@@ -2,7 +2,6 @@
 
 **ScreenVault** is a responsive single-page web application for exploring anime and live-action television series, filtering catalogs by genre, type, language, and status, and inspecting season-by-season episode guides with interactive watch-time analytics.
 
-**Live Demo:** https://immortal-lil.github.io/AniVault/  
 **Repository:** https://github.com/Immortal-LIL/AniVault
 
 ---
