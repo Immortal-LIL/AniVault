@@ -1,6 +1,6 @@
-# ScreenVault — Anime & TV Episode Guide
+# AniVault — Anime & TV Episode Guide
 
-**ScreenVault** is a responsive single-page web application for exploring anime and live-action television series, filtering catalogs by genre, type, language, and status, and inspecting season-by-season episode guides with interactive watch-time analytics.
+**AniVault** is a responsive single-page web application for exploring anime and live-action television series, filtering catalogs by genre, type, language, and status, and inspecting season-by-season episode guides with interactive watch-time analytics.
 
 **Repository:** https://github.com/Immortal-LIL/AniVault
 
@@ -8,11 +8,11 @@
 
 ## Features
 
-- Featured & Searchable Catalog: Loads a curated mix of popular anime and live-action TV series on startup, plus real-time title search and quick genre presets (`Anime`, `Action`, `Fantasy`, `Sci-Fi`).
-- Multi-Criteria Client-Side Filtering & Sorting Filter loaded results by Type (`Animation` vs. `Live-Action TV`), Genre Language and Status and sort by relevance, premiere date (newest/oldest), or title (`A–Z`).
-- Interactive Season & Episode Guide: Selecting any show opens a detailed episode explorer with season filtering, quick-jump episode pills, air dates, individual episode runtimes, and summaries.
-- Visual Season Breakdown (`<canvas>`): Renders an HTML5 `<canvas>` bar chart displaying episode counts per season alongside calculated total watch time (hours and minutes) and a screen-reader text equivalent.
-- Accessible Dark UI: Built with a high-contrast jet-black (`#050507`) and aquamarine (`#2de2b8`) theme, semantic HTML5 landmarks, ARIA live status banners, keyboard-accessible slide-out navigation, and visible focus outlines.
+- **Featured & Searchable Catalog:** Loads a curated mix of popular anime and live-action TV series on startup, plus real-time title search and quick genre presets (`Anime`, `Action`, `Fantasy`, `Sci-Fi`).
+- **Multi-Criteria Client-Side Filtering & Sorting:** Filter loaded results by **Type** (`Animation` vs. `Live-Action TV`), **Genre**, **Language**, and **Status**, and sort by relevance, premiere date (newest/oldest), or title (`A–Z`).
+- **Interactive Season & Episode Guide:** Selecting any show opens a detailed episode explorer with season filtering, quick-jump episode pills, air dates, individual episode runtimes, and summaries.
+- **Visual Season Breakdown (`<canvas>`):** Renders an HTML5 `<canvas>` bar chart displaying episode counts per season alongside calculated total watch time (hours and minutes) and a screen-reader text equivalent.
+- **Accessible Dark UI:** Built with a high-contrast jet-black (`#050507`) and aquamarine (`#2de2b8`) theme, semantic HTML5 landmarks, ARIA live status banners, keyboard-accessible slide-out navigation, and visible focus outlines.
 
 ---
 
@@ -41,5 +41,4 @@
 AniVault/
 ├── index.html   # Main single-page semantic markup and accessible controls
 ├── styles.css   # Custom jet-black & aquamarine theme, responsive grid, focus styles
-└── app.js       # TVmaze API integration, filtering, episode guide, and canvas chart
- 
+└── app.js       # TVmaze API integration, filtering, episode guide, and canvas chart 
